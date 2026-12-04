@@ -78,7 +78,7 @@ Before trusting the output, I inspected both `data/server_revenue.csv` and the r
 
 ---
 
-## Part 2 : Feature Proposal: Bundle-Level Drill-Down on Alerts
+## Part 2 : Feature Proposal: Bundle Level Drill Down on Alerts
 
 - **What I would build:** Whenever a partner triggers a daily alert (`MISSING` or `GAP > 10%`), automatically include a compact per `bundle` breakdown right beneath that partner's alert line showing our revenue, partner revenue, and gap for each app/website.
 - **Why it would help:** A partner-level alert tells the team *who* has a discrepancy, not *where* it is happening. Showing the bundle breakdown immediately distinguishes a single broken app integration (e.g., one bundle dropping 40% while others are normal) from a partner-wide reporting issue (like `Sovrn` on `2026-10-31`, where both `com.fashion.shop` at `-15.2%` and `com.sports.live` at `-17.9%` dropped together), saving manual SQL investigation every morning.
